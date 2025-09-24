@@ -1,0 +1,1 @@
+A clean, responsive bookmark manager built with vanilla JavaScript. Save and organize your favorite websites with automatic favicon retrieval using a modal interface. Features localStorage persistence and a modern glass-morphism design for easy bookmark management.
